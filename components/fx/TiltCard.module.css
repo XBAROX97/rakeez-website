@@ -1,0 +1,16 @@
+.tilt {
+  position: relative;
+  transition: transform 0.2s var(--ease);
+  will-change: transform;
+}
+
+.shine {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 0;
+  border-radius: inherit;
+  transition: opacity 0.2s var(--ease);
+  background: radial-gradient(240px circle at var(--sx, 50%) var(--sy, 50%), rgba(255, 255, 255, 0.12), transparent 70%);
+  pointer-events: none;
+}

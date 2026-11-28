@@ -1,0 +1,58 @@
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 64px;
+  align-items: start;
+}
+.intro :global(.btn) {
+  margin-block-start: 28px;
+}
+.steps {
+  position: relative;
+  display: grid;
+  gap: 14px;
+}
+.steps::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 46px;
+  top: 30px;
+  bottom: 30px;
+  inline-size: 2px;
+  background: linear-gradient(var(--gold), var(--line));
+}
+.steps li {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 22px 24px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.steps h3 {
+  font-size: 18px;
+}
+.steps p {
+  color: var(--soft);
+  font-size: 15px;
+}
+.n {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 46px;
+  block-size: 46px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold);
+  font-weight: 800;
+  font-size: 18px;
+}
+@media (width < 980px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+}

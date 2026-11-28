@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rakeez Solutions</title>
+
+    <!--
+      There is no Next route at "/". Under output:'export' there is no middleware
+      and no redirect config, so locale selection happens here, in 20 lines of
+      plain HTML, rather than by shipping the whole React runtime to perform a
+      redirect. The host-level rule (.htaccess / nginx) is the primary path;
+      this file is the fallback and also gives crawlers a real x-default
+      document with working links.
+    -->
+    <link rel="canonical" href="https://rakeezsolutions.com/" />
+    <link rel="alternate" hreflang="en" href="https://rakeezsolutions.com/en/" />
+    <link rel="alternate" hreflang="ar" href="https://rakeezsolutions.com/ar/" />
+    <link rel="alternate" hreflang="x-default" href="https://rakeezsolutions.com/" />
+    <meta name="robots" content="noindex,follow" />
+
+    <script>
+      (function () {
+        try {
+          var langs = navigator.languages || [navigator.language || "en"];
+          location.replace(/\bar\b/i.test(langs.join(",")) ? "/ar/" : "/en/");
+        } catch (e) {
+          location.replace("/en/");
+        }
+      })();
+    </script>
+    <noscript><meta http-equiv="refresh" content="0;url=/en/" /></noscript>
+  </head>
+  <body>
+    <p><a href="/en/">English</a> &middot; <a href="/ar/" lang="ar">العربية</a></p>
+  </body>
+</html>

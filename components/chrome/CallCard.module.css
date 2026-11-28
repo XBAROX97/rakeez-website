@@ -1,0 +1,234 @@
+/* ===========================================================================
+   THE CALL CARD.
+
+   Second card in the dock, set to match the reply card exactly: same 14/10
+   padding, same hairline on the inline-start edge, same 2px amber rule along
+   its head. Two cards tipped into the back of the proof, not two buttons
+   floating over it.
+
+   NO COLOUR LITERALS IN THIS FILE. Every value is a token, because a raw hex
+   in a component is how #fcc817 ends up as text somewhere it measures 1.47:1 —
+   scripts/audit.mjs errors on any six-digit hex outside the token layer.
+   =========================================================================== */
+
+.card {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  /* A <button> brings a UA border, radius and font. All three are cleared
+     here, then the two edges the design actually wants are drawn back. */
+  border: 0;
+  border-radius: 0;
+  border-inline-start: 1px solid var(--rule);
+  border-block-start: 2px solid var(--mark);
+
+  background: var(--paper);
+  color: var(--ink);
+  padding: 10px 14px;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+
+  /* The only motion this card spends. One curve, site-wide — the audit errors
+     on any other cubic-bezier. */
+  transition:
+    background-color 200ms var(--ease),
+    border-color 200ms var(--ease),
+    color 200ms var(--ease);
+}
+
+.card:hover {
+  background: var(--field);
+}
+
+/* --- connecting -------------------------------------------------------- */
+
+/* No spinner. The label carries the state, and the ground shifts one step —
+   which is also what the reply card does on hover, so the two read as siblings
+   rather than as a card and a widget. */
+.card[data-state="connecting"] {
+  background: var(--field);
+}
+
+/* --- live --------------------------------------------------------------
+   The one place this card spends boldness: it inverts onto the brand yellow.
+
+   --mark as a GROUND is legal and is in fact the highest-contrast surface on
+   the site — near-black on #fcc817 measures 11.87:1 in both themes. As TEXT on
+   paper it would be 1.47:1, which is why nothing here sets `color: var(--mark)`.
+
+   The head rule has to switch with it: 2px of --mark on a --mark ground is an
+   invisible rule, so it becomes --mark-fg and the motif survives the inversion.
+   ---------------------------------------------------------------------- */
+.card[data-state="live"] {
+  background: var(--mark);
+  color: var(--mark-fg);
+  border-block-start-color: var(--mark-fg);
+  border-inline-start-color: var(--mark-fg);
+}
+
+/* --- the press that stops it -------------------------------------------
+   The two states you can interrupt — connecting and live — turn red under the
+   pointer, and ONLY under the pointer. Yellow says the call is up; red says
+   this press takes it down. That is the whole reason --danger exists, and this
+   is its only use on the site.
+
+   :focus-visible is here for the same reason as :hover, not as decoration — a
+   keyboard caller must be able to see that Space ends the call rather than
+   discovering it. The global outline at :focus-visible sits 3px outside the
+   card on the page's own paper, so it survives the red ground.
+   ---------------------------------------------------------------------- */
+.card[data-state="connecting"]:hover,
+.card[data-state="connecting"]:focus-visible,
+.card[data-state="live"]:hover,
+.card[data-state="live"]:focus-visible {
+  background: var(--danger);
+  color: var(--danger-fg);
+  border-block-start-color: var(--danger-fg);
+  border-inline-start-color: var(--danger-fg);
+}
+
+/* --- failed -------------------------------------------------------------
+   Amber TEXT, through --amber, which is theme-aware and clears 4.5:1 in both
+   themes. Not red: red is outside this palette, and the label already says what
+   happened, so colour is never the only signal.
+   ---------------------------------------------------------------------- */
+.card[data-state="failed"] {
+  color: var(--amber);
+}
+
+/* --- the mark -----------------------------------------------------------
+   Five hairlines at the heights of a spoken waveform. Drawn here rather than
+   pulled from an icon set: the brief bans icon libraries and emoji, and one
+   inline path costs less than a request. A handset glyph would have been the
+   templated choice, and it depicts a device nobody in the audience owns.
+   ---------------------------------------------------------------------- */
+.wave {
+  flex: none;
+  inline-size: 15px;
+  block-size: 15px;
+}
+
+/* --- the waveform speaks -------------------------------------------------
+   The fifth and last place this document spends motion, and the only one that
+   is not decoration: five bars that move mean audio is flowing RIGHT NOW. A
+   static card cannot say that — it can only claim it in words, and a caller
+   who has just granted a microphone wants proof, not a label.
+
+   `transform: scaleY()` on `transform-box: fill-box`, not animated geometry
+   attributes: the transform runs on the compositor, so a call that lasts
+   minutes costs no layout. The bars scale about their own centres, which is
+   what makes them read as a level meter rather than as growing sticks.
+
+   The delays are NEGATIVE and irregular on purpose. Positive delays would
+   start all five flat and in step, which reads as a loading spinner; negative
+   ones drop each bar into the middle of its own cycle, so the very first frame
+   is already a waveform. Irregular, because five bars rising in even sequence
+   is a barber's pole, not speech.
+   ---------------------------------------------------------------------- */
+@keyframes speak {
+  from {
+    transform: scaleY(0.28);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.card[data-state="live"] .bar {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: speak 900ms var(--ease) infinite alternate;
+}
+
+/* Each bar keeps the full-height rest state its `d` already draws, so with
+   motion reduced — where globals.css clears animation AND transform on
+   [data-motion] — the mark is the same complete waveform it is at idle. It
+   never depends on an animation to become visible. */
+.card[data-state="live"] .bar:nth-child(1) {
+  animation-delay: -740ms;
+}
+.card[data-state="live"] .bar:nth-child(2) {
+  animation-delay: -160ms;
+}
+.card[data-state="live"] .bar:nth-child(3) {
+  animation-delay: -520ms;
+}
+.card[data-state="live"] .bar:nth-child(4) {
+  animation-delay: -60ms;
+}
+.card[data-state="live"] .bar:nth-child(5) {
+  animation-delay: -390ms;
+}
+
+/* --- type ---------------------------------------------------------------
+   .apparatus supplies the face, the tracking and the uppercase; only the size
+   and the wrapping behaviour belong here.
+   ---------------------------------------------------------------------- */
+.label {
+  font-size: var(--text-1);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* --- state against action ------------------------------------------------
+   The card answers two different questions, and they are not the same
+   sentence. At rest it reports WHAT IS HAPPENING — "Connected" — because that
+   is the thing the caller cannot otherwise verify. Under the pointer it
+   reports WHAT THIS PRESS DOES — "End Call" — arriving with the red ground, so
+   the colour and the words say one thing together.
+
+   Both labels sit in a single grid cell. The card is therefore always as wide
+   as the LONGER of the two, and the swap moves nothing — neither the card's
+   edge nor the clock beside it. Two spans toggled in normal flow would resize
+   the card under the pointer that is aiming at it, and in Arabic, where
+   "متصل" and "إنهاء المكالمة" differ by far more than their English
+   counterparts, that jump would be violent.
+
+   `visibility`, not `display`: a hidden-but-laid-out span still contributes
+   its width to the cell, which is what keeps the measurement honest.
+   ---------------------------------------------------------------------- */
+.labels {
+  display: grid;
+  align-items: center;
+}
+
+.labels > * {
+  grid-area: 1 / 1;
+}
+
+.action {
+  visibility: hidden;
+}
+
+/* Scoped to .swap, which the component adds only while the call can actually
+   be stopped. Without it these would blank the label on hover at idle, where
+   there is no action span to take its place. */
+.card:hover .swap .state,
+.card:focus-visible .swap .state {
+  visibility: hidden;
+}
+
+.card:hover .swap .action,
+.card:focus-visible .swap .action {
+  visibility: visible;
+}
+
+/* The elapsed clock. Latin digits inside <Code>, so it stays in Martian Mono
+   and tabular figures on the Arabic page too — a running time is a quantity
+   read at a glance, and proportional digits make it jump on every tick. */
+.timer {
+  font-size: var(--text-1);
+  line-height: 1.2;
+}
+
+/* Where the agent's audio tracks are attached. Not `display: none` — a
+   detached or undisplayed media element is allowed to stop playing, and this
+   element IS the call. Zero-sized and out of flow instead. */
+.sink {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+}

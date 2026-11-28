@@ -1,0 +1,120 @@
+.work {
+  padding-block-end: calc(var(--section) + 24px);
+}
+
+/* --- desktop: pinned, scroll-driven horizontal row --- */
+.hWrap {
+  position: relative;
+}
+.hPin {
+  position: sticky;
+  top: 0;
+  block-size: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 28px;
+  overflow: hidden;
+}
+
+.counter {
+  padding-inline: var(--pad);
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--softd);
+}
+.counterActive {
+  font-size: 20px;
+  color: var(--gold);
+}
+.counterSlash {
+  opacity: 0.5;
+}
+
+.track2 {
+  display: flex;
+  gap: 24px;
+  padding-inline: var(--pad);
+  will-change: transform;
+}
+.tiltSlot {
+  flex: 0 0 auto;
+  inline-size: min(80vw, 420px);
+  block-size: min(62vh, 480px);
+}
+
+/* --- the card itself, shared by desktop and mobile --- */
+.proj {
+  display: flex;
+  flex-direction: column;
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: var(--r);
+  overflow: hidden;
+  background: var(--navy-2);
+  border: 1px solid var(--lined);
+  transition: border-color 0.3s var(--ease);
+}
+.proj:hover {
+  border-color: var(--navy-line);
+}
+
+.img {
+  flex: none;
+}
+.img img {
+  display: block;
+  inline-size: 100%;
+  block-size: 230px;
+  object-fit: cover;
+}
+
+.txt {
+  flex: 1;
+  padding: 22px 24px;
+}
+.txt h3 {
+  font-size: 20px;
+  margin-block: 2px 6px;
+}
+.txt p {
+  color: var(--softd);
+  font-size: 15px;
+}
+.kind {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold);
+}
+.view {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-block-start: 12px;
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--gold);
+}
+
+/* --- mobile / touch / reduced motion: plain swipe row --- */
+.swipe {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-inline: var(--pad);
+  padding-block: 8px 4px;
+  margin-block-start: 8px;
+}
+.swipe .proj {
+  flex: 0 0 auto;
+  inline-size: 82vw;
+  max-inline-size: 360px;
+  scroll-snap-align: start;
+}
+
+@media (width < 620px) {
+  .img img {
+    block-size: 190px;
+  }
+}

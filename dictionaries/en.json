@@ -1,0 +1,845 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "work": "Our work",
+    "about": "About",
+    "process": "How we work",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "cta": "Book a consultation",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "language": "العربية"
+  },
+  "sections": {
+    "hero": "Home",
+    "services": "Services",
+    "work": "Our work",
+    "about": "About",
+    "process": "How we work",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Rakeez Solutions",
+    "subtitle": "Software, cloud and security systems for your business, from one partner.",
+    "pillTag": "Riyadh",
+    "pill": "Websites, apps and security systems",
+    "h1a": "Your business, built to",
+    "h1em": "run smarter",
+    "h1b": ".",
+    "sub": "Rakeez Solutions Consulting builds websites, mobile apps and business systems, hosts and supports them, and installs the security systems on site. One partner, from the first idea to everyday support.",
+    "cta1": "Start your project",
+    "cta2": "See our work",
+    "trust": {
+      "delivered": "projects delivered",
+      "satisfaction": "client satisfaction",
+      "bilingualValue": "AR · EN",
+      "bilingual": "Arabic and English"
+    },
+    "chipSmall": "Every build",
+    "chipStrong": "Mobile-ready, AR / EN",
+    "shotAlt": "Rakeez HR, a web platform built by Rakeez Solutions",
+    "phoneAlt": "Rakeez HR mobile app"
+  },
+  "strip": {
+    "items": [
+      "Websites & web apps",
+      "Mobile apps",
+      "Dashboards",
+      "Custom systems",
+      "Hosting & support",
+      "SEO & marketing",
+      "CCTV",
+      "Access control",
+      "IP phones",
+      "Fire & intrusion alarms"
+    ]
+  },
+  "statement": {
+    "text": "You don't need more tools. You need a partner who understands your problem and solves it: a website that sells, an app that serves your customers, and marketing that brings new ones.",
+    "highlight": ["more", "partner"]
+  },
+  "marquee": {
+    "text": "Websites · Apps · Systems · Marketing ·"
+  },
+  "services": {
+    "subtitle": "Our services",
+    "title": "Everything your business runs on, from one team",
+    "lead": "Software, cloud and on-site systems usually come from three different vendors. We do all three, so nothing falls between the cracks.",
+    "more": "Learn more",
+    "items": {
+      "web": {
+        "title": "Websites & web apps",
+        "desc": "Fast, bilingual websites and online stores with an admin panel you control, built to bring in customers, not just to look good.",
+        "tags": [
+          "Company websites",
+          "Online stores",
+          "Booking & ordering",
+          "Web systems"
+        ],
+        "alt": "Website design illustration"
+      },
+      "mobile": {
+        "title": "Mobile apps",
+        "desc": "iOS and Android apps for your customers and your staff.",
+        "tags": [],
+        "alt": "Mobile app design illustration"
+      },
+      "software": {
+        "title": "Custom systems & dashboards",
+        "desc": "A system built around your own process, and your numbers in one clear place.",
+        "tags": [],
+        "alt": "Dashboard and systems illustration"
+      },
+      "hosting": {
+        "title": "Hosting & support",
+        "desc": "Secure servers, business email, backups and monthly support plans.",
+        "tags": [],
+        "alt": "Server hosting illustration"
+      },
+      "marketing": {
+        "title": "Marketing & branding",
+        "desc": "Social media, ad campaigns, SEO and a brand people remember.",
+        "tags": [],
+        "alt": "Marketing and branding illustration"
+      },
+      "security": {
+        "title": "Security & low-current systems",
+        "desc": "Protect every site and branch, and watch it all from your phone.",
+        "tags": [
+          "CCTV cameras",
+          "Access control & attendance",
+          "IP phone systems",
+          "Fire & intrusion alarms"
+        ],
+        "alt": "Security systems illustration"
+      }
+    }
+  },
+  "work": {
+    "eyebrow": "Our work",
+    "title": "Real systems, running real businesses",
+    "lead": "A few of the products we have designed, built and still support.",
+    "all": "Talk to us about your project",
+    "view": "View case study",
+    "projects": {
+      "rakeezHr": {
+        "kind": "Web app · Business system",
+        "title": "Rakeez HR",
+        "desc": "Payroll, attendance, leave, onboarding and assets in one platform for Saudi companies, with GOSI splits, WPS files and end-of-service calculated automatically."
+      },
+      "hrMobile": {
+        "kind": "Mobile app",
+        "title": "Rakeez HR mobile",
+        "desc": "Employees check in, request leave and read their payslips from their phone."
+      },
+      "whatsappAutomation": {
+        "kind": "Automation",
+        "title": "WhatsApp automation",
+        "desc": "Customer conversations on WhatsApp Business answered and routed automatically."
+      },
+      "voiceAgent": {
+        "kind": "AI · Voice",
+        "title": "Voice agent",
+        "desc": "A real-time voice agent: a caller speaks, the system answers, and the call is handed to a person on request."
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "A technology partner that understands how your business runs",
+    "body": "Rakeez Solutions Consulting is a Riyadh company that builds the systems businesses run on: websites and apps, dashboards, hosting and support, and the security and communication systems on site. We start from the real problem in your business, build a practical solution around it, and stay with you after launch.",
+    "stats": {
+      "projects": "Projects completed",
+      "clients": "Happy clients",
+      "years": "Years of experience",
+      "satisfaction": "Client satisfaction"
+    },
+    "points": [
+      {
+        "t": "One partner",
+        "d": "Software, hosting and on-site systems from the same team, with one number to call."
+      },
+      {
+        "t": "Arabic and English",
+        "d": "Every system we build works fully in both languages, right-to-left included."
+      },
+      {
+        "t": "We stay after launch",
+        "d": "Monthly support plans, updates and a team that answers when you need it."
+      }
+    ],
+    "timelineTitle": "Our journey",
+    "timeline": [
+      {
+        "year": "2024",
+        "title": "Founded in Riyadh",
+        "desc": "Rakeez Solutions Consulting starts with websites and custom software."
+      },
+      {
+        "year": "2025",
+        "title": "Growing the team",
+        "desc": "Mobile apps, cloud hosting and support plans join the services, and the first business platforms go live."
+      },
+      {
+        "year": "2026",
+        "title": "One partner for everything",
+        "desc": "Security and low-current systems, marketing and branding complete the offer."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "title": "Clear steps, no surprises",
+    "lead": "You always know what is being built, what it costs and when it will be ready.",
+    "cta": "Start your project",
+    "steps": [
+      {
+        "t": "Consultation",
+        "d": "We listen, visit your site if needed, and understand the goal."
+      },
+      {
+        "t": "Clear proposal",
+        "d": "Scope, timeline and price in writing before any work starts."
+      },
+      {
+        "t": "Design & build",
+        "d": "You see progress regularly and approve each stage."
+      },
+      {
+        "t": "Launch & support",
+        "d": "We go live, train your team, and keep supporting you."
+      }
+    ]
+  },
+  "serve": {
+    "eyebrow": "Who we serve",
+    "title": "Built around how your industry works",
+    "items": [
+      {
+        "t": "Contracting companies",
+        "d": "Site cameras, worker attendance and access, project dashboards and reports."
+      },
+      {
+        "t": "Restaurants & cafés",
+        "d": "Websites, ordering and booking, CCTV, IP phones and alarms for every branch."
+      },
+      {
+        "t": "Companies and organisations",
+        "d": "Custom systems, hosting, monthly support and digital marketing that grow with you."
+      }
+    ]
+  },
+  "clientsSection": {
+    "title": "Businesses that work with us"
+  },
+  "pricing": {
+    "eyebrow": "Website packages",
+    "title": "Choose the right package for you",
+    "subtitle": "Clear starting prices for websites. Apps, systems and security installations are quoted after a short consultation.",
+    "button": "Get started",
+    "whatsappMessage": "Hi, I'm interested in the {{plan}} plan ({{price}}).",
+    "popular": "Most popular",
+    "from": "Starting from",
+    "offerBanner": "Limited-time offer: save up to 17% on all website packages",
+    "save": "Save",
+    "was": "Was",
+    "quote": "Request a quote",
+    "marketingNote": "Need marketing? Ask about our monthly marketing packages.",
+    "basic": {
+      "name": "Starter",
+      "description": "A professional website that gets your business found, ready in days.",
+      "oldPrice": "3,000 SAR",
+      "price": "2,499 SAR",
+      "savePercent": "17%",
+      "features": [
+        "Company or portfolio website (up to 5 pages)",
+        "Content writing for 5 pages",
+        "Contact forms that reach your inbox",
+        "WhatsApp chat button",
+        "Your location on Google Maps",
+        "Fast, optimised performance",
+        "Mobile responsive design",
+        "Social media links",
+        "Free SSL certificate (https)"
+      ],
+      "tags": [
+        "Fast launch",
+        "Up to 5 pages",
+        "Mobile ready"
+      ],
+      "delivery": "7 to 10 working days"
+    },
+    "professional": {
+      "name": "Growth",
+      "description": "Turn your website into a store that takes orders and payments around the clock.",
+      "oldPrice": "9,000 SAR",
+      "price": "7,499 SAR",
+      "savePercent": "17%",
+      "features": [
+        "Everything in Starter",
+        "Arabic and English website",
+        "Online store (up to 500 products)",
+        "We add your first 20 products and train you to add the rest",
+        "Payment gateway (mada, Apple Pay, cards)",
+        "Admin panel to manage products and orders",
+        "SEO setup and Google Business Profile",
+        "Visitor analytics",
+        "3 months of free support"
+      ],
+      "tags": [
+        "Online store",
+        "Bilingual",
+        "Online payments"
+      ],
+      "delivery": "3 to 4 weeks"
+    },
+    "custom": {
+      "name": "Digital transformation",
+      "description": "Your website plus custom systems and apps that run your operations, built entirely around your business.",
+      "price": "Price on request",
+      "features": [
+        "Everything in Growth",
+        "Custom systems of your choice (HR, inventory, booking or similar)",
+        "iOS and Android mobile app",
+        "Reporting and analytics dashboards",
+        "Accounting, ERP or CRM integration",
+        "Buy now, pay later with Tabby and Tamara",
+        "Unlimited products and pages",
+        "Customer accounts, loyalty points and coupons",
+        "Shipping company integration (Aramex, SMSA and others)",
+        "ZATCA e-invoicing",
+        "WhatsApp order notifications",
+        "Multi-branch management",
+        "Marketing automation",
+        "Cloud hosting, security and backups",
+        "6 months of dedicated support",
+        "Dedicated project manager and priority support"
+      ],
+      "tags": [
+        "Custom systems",
+        "Mobile app",
+        "Integrations",
+        "Project manager"
+      ],
+      "delivery": "Based on project scope"
+    },
+    "addons": {
+      "eyebrow": "Build your package",
+      "title": "Add only what you need",
+      "subtitle": "Start with any plan, then add extras. Every add-on works with any of our website packages.",
+      "cta": "Ask about add-ons",
+      "whatsappMessage": "Hi, I'd like to add extras to my website package.",
+      "items": {
+        "extraPage": {
+          "name": "Extra page",
+          "price": "200 SAR",
+          "unit": "per page"
+        },
+        "extraLanguage": {
+          "name": "Extra language",
+          "price": "500 SAR",
+          "unit": "starting from"
+        },
+        "content": {
+          "name": "Content writing",
+          "price": "100 SAR",
+          "unit": "per page"
+        },
+        "store": {
+          "name": "Online store for Starter",
+          "price": "2,500 SAR",
+          "unit": "starting from"
+        },
+        "payment": {
+          "name": "Payment gateway (mada, Apple Pay, cards)",
+          "price": "750 SAR",
+          "unit": "one-time"
+        },
+        "bnpl": {
+          "name": "Tabby and Tamara (buy now, pay later)",
+          "price": "1,000 SAR",
+          "unit": "one-time"
+        },
+        "chatbot": {
+          "name": "WhatsApp chatbot",
+          "price": "1,000 SAR",
+          "unit": "starting from"
+        },
+        "logo": {
+          "name": "Logo and visual identity",
+          "price": "800 SAR",
+          "unit": "starting from"
+        },
+        "animation": {
+          "name": "Motion graphics and animation",
+          "price": "500 SAR",
+          "unit": "starting from"
+        },
+        "support": {
+          "name": "6 months of support",
+          "price": "1,200 SAR",
+          "unit": "starting from"
+        },
+        "rush": {
+          "name": "Rush delivery (on the package price)",
+          "price": "+25%",
+          "unit": "starting from"
+        }
+      }
+    },
+    "deliveryLabel": "Delivery"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions we hear often",
+    "items": {
+      "timeline": {
+        "q": "How long does a website or app take?",
+        "a": "A company website usually takes a few weeks; an online store, app or custom system takes longer depending on scope. You get a written timeline with the proposal, before any work starts."
+      },
+      "price": {
+        "q": "How much will my project cost?",
+        "a": "Website packages start from 2,000 SAR. Apps, custom systems and security installations are priced after a short consultation, and the price is fixed in writing in the proposal."
+      },
+      "languages": {
+        "q": "Do you build in Arabic and English?",
+        "a": "Yes. Every website and system we build works fully in both languages, including right-to-left layouts, Arabic fonts and bilingual admin panels."
+      },
+      "support": {
+        "q": "What happens after launch?",
+        "a": "We train your team and stay with you. Monthly support plans cover updates, fixes, backups, monitoring and changes, with a team that answers in Arabic or English."
+      },
+      "hosting": {
+        "q": "Can you host my website and business email?",
+        "a": "Yes. We provide secure hosting, SSL certificates, business email on your domain, daily backups and monitoring, or we can manage your existing servers."
+      },
+      "security": {
+        "q": "Do you install CCTV and access control as well?",
+        "a": "Yes. We design and install CCTV cameras, access control and attendance, IP phone systems, and fire and intrusion alarms for offices, sites and branches, with viewing from your phone."
+      },
+      "marketing": {
+        "q": "Do you handle marketing and social media?",
+        "a": "Yes. We manage social media accounts, ad campaigns, content and SEO, and we can build your brand identity from the logo to the guidelines."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Have a project in mind? Let's talk.",
+    "lead": "Tell us what you need and we will come back to you with a clear plan, scope and price.",
+    "whatsapp": "Chat on WhatsApp",
+    "formTitle": "Send us a message",
+    "map": "Open in Maps",
+    "form": {
+      "name": "Your name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "subject": "Subject",
+      "message": "Your message",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "success": "Message sent. We will get back to you soon.",
+      "error": "The message could not be sent. Please try again or contact us on WhatsApp.",
+      "errors": {
+        "name": "Name is required",
+        "email": "Email is required",
+        "emailInvalid": "Please enter a valid email",
+        "message": "Message is required"
+      }
+    },
+    "info": {
+      "address": "Office",
+      "addressValue": "Qurtuba District, Al-Rafha Street, 2nd Floor, Riyadh",
+      "email": "Email",
+      "phone": "Phone",
+      "hours": "Working hours",
+      "hoursValue": "Sat to Thu, 9 AM to 5 PM"
+    }
+  },
+  "cta": {
+    "contactUs": "WhatsApp us",
+    "requestQuote": "Request a quote"
+  },
+  "voice": {
+    "call": "Call Us",
+    "connecting": "Connecting…",
+    "connected": "Connected",
+    "cancel": "Cancel",
+    "end": "End Call",
+    "errors": {
+      "busy": "Too many callers, try again shortly",
+      "mic": "Microphone access denied",
+      "failed": "Could not connect, try again"
+    }
+  },
+  "footer": {
+    "company": "Rakeez Solutions Consulting",
+    "tagline": "Software, cloud and security systems for your business, from one partner.",
+    "groups": {
+      "software": "Software",
+      "cloud": "Cloud & growth",
+      "security": "Security",
+      "company": "Company"
+    },
+    "social": "Follow us",
+    "copyright": "© {{year}} Rakeez Solutions Consulting. All rights reserved.",
+    "legal": {
+      "title": "Registration",
+      "legalName": "Rakeez Solutions Consulting Company",
+      "cr": "CR No.",
+      "vat": "VAT No.",
+      "nationalAddress": "National Address",
+      "nationalAddressValue": "Building 4308, Al Tarfa St, Qurtubah Dist., Riyadh 13248",
+      "shortAddress": "Short Address"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "tryAgain": "Try again",
+    "close": "Close",
+    "open": "Open",
+    "menu": "Menu"
+  },
+  "servicePages": {
+    "common": {
+      "home": "Home",
+      "services": "Services",
+      "includedTitle": "What the work covers",
+      "localTitle": "Why it works in Saudi Arabia",
+      "pricingTitle": "What it costs",
+      "pricingBody": "Website packages start from 2,000 SAR. Apps, systems, hosting plans and security installations are quoted after a short consultation, in writing, before any commitment.",
+      "pricingLink": "See the packages",
+      "ctaTitle": "Start a conversation",
+      "ctaBody": "Tell us what you need and we will tell you what it takes: scope, cost and timeline, before any commitment.",
+      "relatedTitle": "Other services"
+    },
+    "web": {
+      "metaTitle": "Website Development in Riyadh | Rakeez Solutions",
+      "metaDescription": "Company websites, online stores and web apps for Riyadh businesses. Arabic and English, mada payments, e-invoicing ready, and fast hosting close to your users.",
+      "h1": "Website development in Riyadh",
+      "lede": "A website your customer can read in Arabic or English, pay on with mada, and open on a phone over a weak connection. We build the site and the things behind it: the invoice that satisfies ZATCA, the form that actually reaches your inbox, the pages a search engine can index.",
+      "included": [
+        {
+          "title": "Company websites",
+          "body": "Designed and built for your business rather than adapted from a template, in Arabic and English from the first wireframe."
+        },
+        {
+          "title": "Online stores",
+          "body": "Catalogue, cart and checkout with mada and Apple Pay, and an admin panel your team can run in Arabic."
+        },
+        {
+          "title": "Web apps & portals",
+          "body": "Booking, ordering, customer portals and internal web systems with roles, reports and a control panel you own."
+        },
+        {
+          "title": "Content you can edit",
+          "body": "Pages, products and translations behind a login, with both language versions edited side by side."
+        }
+      ],
+      "local": [
+        {
+          "title": "Right-to-left built in",
+          "body": "Menus, tables, forms, icons and charts all mirror correctly. It is designed in from the start, not added later."
+        },
+        {
+          "title": "mada, not just Visa",
+          "body": "A checkout that takes only international cards loses many Saudi shoppers. mada is configured and tested with real cards before launch."
+        },
+        {
+          "title": "E-invoicing ready",
+          "body": "If the site issues invoices, they include the Arabic fields, required tags and a QR code that validates."
+        }
+      ]
+    },
+    "mobile": {
+      "metaTitle": "Mobile App Development in Riyadh | Rakeez Solutions",
+      "metaDescription": "iOS and Android apps for Riyadh businesses: customer apps, staff apps, booking and delivery. Arabic and English, mada and Apple Pay, published and supported.",
+      "h1": "Mobile app development in Riyadh",
+      "lede": "An app your customers keep on their phone, or one your staff use every day in the field. We design it, build it for iOS and Android, publish it on the stores, and keep it running after launch.",
+      "included": [
+        {
+          "title": "Customer apps",
+          "body": "Ordering, booking, loyalty and account apps with mada and Apple Pay, notifications and a clean bilingual interface."
+        },
+        {
+          "title": "Staff & field apps",
+          "body": "Attendance, tasks, inspections and requests that keep working on a weak signal and sync when the connection returns."
+        },
+        {
+          "title": "Admin panel included",
+          "body": "Every app comes with a web control panel to manage content, users, orders and reports."
+        },
+        {
+          "title": "Store publishing",
+          "body": "We prepare the listings and publish on the App Store and Google Play under your own account."
+        }
+      ],
+      "local": [
+        {
+          "title": "Arabic and English in one app",
+          "body": "The app switches language and direction cleanly, with Arabic fonts that read well on small screens."
+        },
+        {
+          "title": "Local payments",
+          "body": "mada, Apple Pay and the gateways Saudi customers already trust, tested before launch."
+        },
+        {
+          "title": "Support after release",
+          "body": "OS updates, store requirements and new devices keep changing. Support plans keep the app current."
+        }
+      ]
+    },
+    "software": {
+      "metaTitle": "Custom Software & Dashboards in Riyadh | Rakeez Solutions",
+      "metaDescription": "Custom business systems and dashboards for Riyadh companies: HR, operations, inventory and reporting. Hijri dates, GOSI and WPS handled, Arabic and English.",
+      "h1": "Custom systems & dashboards in Riyadh",
+      "lede": "Most businesses do not need another off-the-shelf system with an Arabic skin. They need the one process that runs the company built properly, and their numbers in one place they can trust.",
+      "included": [
+        {
+          "title": "Business systems",
+          "body": "HR, operations, inventory, finance, or the one workflow that currently lives in a spreadsheet only its author can open."
+        },
+        {
+          "title": "Dashboards & reports",
+          "body": "Your sales, projects and operations on one screen, with reports management can act on."
+        },
+        {
+          "title": "Integrations",
+          "body": "Connected to the accounting, ERP, CRM and payment systems you already use, so data is entered once."
+        }
+      ],
+      "local": [
+        {
+          "title": "Payroll that survives an audit",
+          "body": "GOSI contributions at the correct rates, end-of-service to the rules, and a WPS file the bank accepts."
+        },
+        {
+          "title": "Hijri and Gregorian, both",
+          "body": "Leave, contracts and Ramadan hours move on the Hijri calendar, and the system understands that."
+        },
+        {
+          "title": "Arabic done properly",
+          "body": "Labels, messages, exported reports and printed documents all read correctly in Arabic and in English."
+        }
+      ]
+    },
+    "hosting": {
+      "metaTitle": "Hosting & Support Plans in Riyadh | Rakeez Solutions",
+      "metaDescription": "Secure hosting, business email, backups, monitoring and monthly support plans for websites and systems in Riyadh, with a team that answers in Arabic or English.",
+      "h1": "Hosting & support in Riyadh",
+      "lede": "A website or system is not finished at launch. Certificates expire, software needs updates, and what was fast last year is not. We host it, watch it and keep it running.",
+      "included": [
+        {
+          "title": "Hosting & servers",
+          "body": "Secure servers and VPS, SSL certificates, deployment and monitoring, hosted close to your users."
+        },
+        {
+          "title": "Business email",
+          "body": "Professional email on your own domain, set up on your team's phones and computers."
+        },
+        {
+          "title": "Backups",
+          "body": "Automatic backups with a tested way to restore, so one bad day does not cost you your data."
+        },
+        {
+          "title": "Monthly support plans",
+          "body": "Updates, fixes, small changes and performance work, with an agreed response time."
+        }
+      ],
+      "local": [
+        {
+          "title": "Support on the Saudi working week",
+          "body": "Cover that matches when your business is open, Ramadan hours included."
+        },
+        {
+          "title": "Domains and certificates watched",
+          "body": "An expired certificate takes the site offline and an expired domain takes the email with it. Both are monitored."
+        },
+        {
+          "title": "Data stays where it should",
+          "body": "Hosting regions are chosen with Saudi data protection rules in mind."
+        }
+      ]
+    },
+    "marketing": {
+      "metaTitle": "Marketing, SEO & Branding in Riyadh | Rakeez Solutions",
+      "metaDescription": "Social media management, ad campaigns, SEO and brand identity for Riyadh businesses. Arabic and English content that brings customers, measured every month.",
+      "h1": "Marketing & branding in Riyadh",
+      "lede": "A good website or app still needs customers to find it. We plan the message, run the channels and measure what brings in business, in Arabic and English.",
+      "included": [
+        {
+          "title": "Social media management",
+          "body": "Content plans, design and posting on the platforms your customers actually use, from Instagram and X to Snapchat and TikTok."
+        },
+        {
+          "title": "Ad campaigns",
+          "body": "Targeted campaigns on Google and social platforms with clear budgets and monthly reports."
+        },
+        {
+          "title": "SEO",
+          "body": "So customers find you on Google when they search for your services in Riyadh."
+        },
+        {
+          "title": "Brand identity",
+          "body": "Logo, colours, typography and guidelines your team can apply on its own."
+        }
+      ],
+      "local": [
+        {
+          "title": "Content written for the market",
+          "body": "Arabic content written for Saudi customers, not translated from English."
+        },
+        {
+          "title": "Local search",
+          "body": "Google Business Profile, maps and Arabic keywords set up for the searches that matter in your city."
+        },
+        {
+          "title": "Measured, not guessed",
+          "body": "Every campaign reports on leads and sales, not only on likes."
+        }
+      ]
+    },
+    "security": {
+      "metaTitle": "CCTV & Security Systems in Riyadh | Rakeez Solutions",
+      "metaDescription": "CCTV, access control and attendance, IP phones, and fire and intrusion alarms for offices, sites and branches in Riyadh. Installed and supported.",
+      "h1": "Security & low-current systems in Riyadh",
+      "lede": "Cameras that actually cover the entrances, doors that know who opened them, phones that ring in every branch, and alarms that reach someone. We design, install and support the systems on site, and connect them to your phone.",
+      "included": [
+        {
+          "title": "CCTV cameras",
+          "body": "Day and night coverage for offices, sites, warehouses and branches, with live viewing and recordings on your phone."
+        },
+        {
+          "title": "Access control & attendance",
+          "body": "Card, fingerprint and face readers on doors and gates, with attendance reports for your staff and workers."
+        },
+        {
+          "title": "IP phone systems",
+          "body": "Office and branch phones on one system, with extensions, call transfer and voicemail."
+        },
+        {
+          "title": "Fire & intrusion alarms",
+          "body": "Detectors, panels and sirens that alert the right people immediately, inside and outside working hours."
+        }
+      ],
+      "local": [
+        {
+          "title": "Built for contractors and branches",
+          "body": "Site cameras and worker attendance for contracting companies, and the same setup in every restaurant or shop branch."
+        },
+        {
+          "title": "One partner for software and hardware",
+          "body": "Attendance from the door readers can feed straight into your HR or payroll system."
+        },
+        {
+          "title": "Maintenance after installation",
+          "body": "Periodic checks, recording health and quick repairs, so the system works on the day you need it."
+        }
+      ]
+    }
+  },
+  "callback": {
+    "title": "Request a call back",
+    "lede": "Leave your number and we will call you back.",
+    "phone": "Phone number",
+    "phonePlaceholder": "05XXXXXXXX",
+    "phoneInvalid": "Enter a valid phone number",
+    "submit": "Request a call",
+    "sending": "Sending...",
+    "success": "Thanks — we will call you back soon.",
+    "error": "Could not send. Please try WhatsApp instead.",
+    "close": "Close",
+    "emailSubject": "Call back request — {{phone}}",
+    "emailMessage": "{{name}} asked to be called back on {{phone}}."
+  },
+  "workPages": {
+    "common": {
+      "home": "Home",
+      "work": "Our work",
+      "highlightsTitle": "What's inside",
+      "relatedTitle": "More of our work",
+      "ctaTitle": "Want something built like this?",
+      "ctaBody": "Tell us what you need and we will come back with a clear plan, scope and price.",
+      "ctaButton": "Talk to us about your project"
+    },
+    "rakeezHr": {
+      "metaTitle": "Rakeez HR — Case Study | Rakeez Solutions",
+      "metaDescription": "Payroll, attendance, leave, onboarding and assets in one platform for Saudi companies, with GOSI splits, WPS files and end-of-service calculated automatically.",
+      "highlights": [
+        {
+          "title": "Payroll",
+          "body": "Calculated automatically, with GOSI splits and end-of-service pay."
+        },
+        {
+          "title": "Attendance & leave",
+          "body": "Tracked in the same platform, for every employee."
+        },
+        {
+          "title": "Onboarding & assets",
+          "body": "New hires and the equipment issued to them, handled in one place."
+        },
+        {
+          "title": "WPS files",
+          "body": "Generated automatically for Saudi payroll compliance."
+        }
+      ]
+    },
+    "hrMobile": {
+      "metaTitle": "Rakeez HR mobile — Case Study | Rakeez Solutions",
+      "metaDescription": "The mobile companion to Rakeez HR: employees check in, request leave and read their payslips from their phone.",
+      "highlights": [
+        {
+          "title": "Check in from the phone",
+          "body": "Employees clock in without a kiosk or a paper sheet."
+        },
+        {
+          "title": "Leave requests",
+          "body": "Submitted and tracked from the same app."
+        },
+        {
+          "title": "Payslips",
+          "body": "Viewed on the phone, as soon as they are issued."
+        }
+      ]
+    },
+    "whatsappAutomation": {
+      "metaTitle": "WhatsApp automation — Case Study | Rakeez Solutions",
+      "metaDescription": "Customer conversations on WhatsApp Business answered and routed automatically, with no conversation tracked by hand.",
+      "highlights": [
+        {
+          "title": "Answered automatically",
+          "body": "Every customer message on WhatsApp Business gets a reply without someone watching the chat."
+        },
+        {
+          "title": "Routed automatically",
+          "body": "Conversations reach the right person on the team without being forwarded by hand."
+        },
+        {
+          "title": "Built on WhatsApp Business",
+          "body": "Works inside the app your customers already use to message you."
+        }
+      ]
+    },
+    "voiceAgent": {
+      "metaTitle": "Voice agent — Case Study | Rakeez Solutions",
+      "metaDescription": "A real-time voice agent: a caller speaks, the system answers, and the call is handed to a person on request. Built by Rakeez Solutions in Riyadh.",
+      "highlights": [
+        {
+          "title": "Speaks and listens in real time",
+          "body": "The caller talks, the system answers, in the same conversation."
+        },
+        {
+          "title": "Handed to a person on request",
+          "body": "A caller can ask for a human at any point and the call is transferred."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,318 @@
+@import "tailwindcss";
+
+/* ===========================================================================
+   RAKEEZ — NAVY & GOLD (2026-11 redesign)
+
+   The same palette and face as the company profile, services deck and ads:
+   deep navy grounds, one gold accent, Cairo for both scripts.
+
+   Two grounds alternate down the page: --light (sections) and --navy (bands).
+   Gold is a FILL and a highlight on navy; as text on light it goes through
+   --gold-text, which clears 4.5:1.
+
+   Contrast (measured):
+     --ink    #0e1a2e on --light #f4f6fa   16.1:1
+     --soft   #4a5568 on --light           7.0:1
+     --gold-text #7a5600 on --light        5.9:1
+     --softd  #aebbd2 on --navy  #0b1628   9.6:1
+     --gold   #f5cf58 on --navy            11.6:1
+     --navy   on --gold                    11.6:1
+   =========================================================================== */
+
+@layer base {
+  :root {
+    color-scheme: light;
+
+    --navy: #0b1628;
+    --navy-2: #13223d;
+    --navy-3: #1b2d4e;
+    --gold: #f5cf58;
+    --gold-2: #fcc817; /* logo yellow — fills and marks only */
+    --gold-soft: #fff6d6;
+    --gold-text: #7a5600;
+    --light: #f4f6fa;
+    --card: #ffffff;
+    --ink: #0e1a2e;
+    --soft: #4a5568;
+    --softd: #aebbd2;
+    --line: #dce1ea;
+    --lined: #26385a;
+    --line-strong: #c9d2e2;
+    --line-hover: #b9c4d6;
+    --on-navy: #d7dfec;
+    --gold-light: #ffe7a0;
+    --gold-shimmer: #fff3c4; /* brightest stop in the custom-tier border sweep */
+    --navy-line: #3a5180;
+    --navy-glow: #1d3157;
+    --success: #067647;
+    --danger: #b42318;
+    --danger-fg: #ffffff;
+
+    --r-sm: 12px;
+    --r: 22px;
+    --r-lg: 32px;
+    --shadow: 0 24px 50px -28px rgba(14, 26, 46, 0.35);
+    --shadow-gold: 0 10px 30px -10px rgba(245, 207, 88, 0.7);
+    --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+    --wrap: 1200px;
+    --pad: clamp(18px, 4vw, 28px);
+    --section: clamp(72px, 9vw, 112px);
+
+    --f-body: var(--font-cairo), "Segoe UI", Tahoma, Arial, sans-serif;
+    --f-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    /* Compatibility names used by the call card, the contact form and
+       components/type/Code.tsx. They point into the palette above. */
+    --paper: var(--card);
+    --ink-2: var(--soft);
+    --ink-3: var(--soft);
+    --ink-4: #5d6b80;
+    --rule: var(--line);
+    --field: var(--light);
+    --mark: var(--gold);
+    --mark-fg: var(--navy);
+    --amber: var(--gold-text);
+    --focus: #2f6fe0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--light);
+    color: var(--ink);
+    font-family: var(--f-body);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .navy :focus-visible {
+    outline-color: var(--gold);
+  }
+
+  ::selection {
+    background: var(--gold);
+    color: var(--navy);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 800;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+
+  :lang(ar) h1,
+  :lang(ar) h2 {
+    line-height: 1.4;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0s !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-2: var(--navy-2);
+  --color-gold: var(--gold);
+  --color-light: var(--light);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-paper: var(--paper);
+  --color-rule: var(--rule);
+  --color-field: var(--field);
+  --font-body: var(--f-body);
+  --font-mono: var(--f-mono);
+}
+
+@theme {
+  /* lib/cn.ts registers exactly text-1..text-8 with tailwind-merge. */
+  --text-1: 12px;
+  --text-2: 13px;
+  --text-3: 14px;
+  --text-4: 16px;
+  --text-5: 18px;
+  --text-6: clamp(22px, 2.4vw, 28px);
+  --text-7: clamp(38px, 5.4vw, 66px);
+  --text-8: clamp(30px, 4vw, 46px);
+}
+
+/* ===========================================================================
+   Shared building blocks. Section-specific styling lives in each section's
+   CSS module; these are the pieces every section reuses.
+   =========================================================================== */
+@layer components {
+  .wrap {
+    max-width: var(--wrap);
+    margin-inline: auto;
+    padding-inline: var(--pad);
+  }
+
+  .section {
+    padding-block: var(--section);
+  }
+
+  .navy {
+    background: var(--navy);
+    color: #fff;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--gold-text);
+  }
+  .eyebrow::before {
+    content: "";
+    inline-size: 22px;
+    block-size: 3px;
+    border-radius: 3px;
+    background: var(--gold);
+  }
+  .navy .eyebrow {
+    color: var(--gold);
+  }
+
+  .h2 {
+    font-size: var(--text-8);
+    margin-block: 10px 14px;
+  }
+
+  .lead {
+    font-size: 18px;
+    color: var(--soft);
+    max-inline-size: 620px;
+  }
+  .navy .lead {
+    color: var(--softd);
+  }
+
+  .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 24px 40px;
+    flex-wrap: wrap;
+    margin-block-end: 44px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-block-size: 48px;
+    padding: 12px 26px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition:
+      transform 0.25s var(--ease),
+      box-shadow 0.25s var(--ease),
+      background-color 0.25s var(--ease),
+      color 0.25s var(--ease);
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+  .btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+    box-shadow: var(--shadow-gold);
+  }
+  .btn-navy {
+    background: var(--navy);
+    color: #fff;
+  }
+  .btn-ghost {
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #fff;
+  }
+  .btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
+  .btn-line {
+    border: 1px solid var(--line);
+    color: var(--ink);
+    background: var(--card);
+  }
+
+  /* Directional glyphs flip in Arabic. */
+  .flip {
+    display: inline-block;
+  }
+  [dir="rtl"] .flip {
+    transform: scaleX(-1);
+  }
+
+  .ltr {
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  /* Entrance: the rest state is visible; only the keyframe starts at 0. */
+  .rise {
+    animation: rise 0.8s var(--ease) both;
+  }
+  .rise-1 {
+    animation-delay: 0.08s;
+  }
+  .rise-2 {
+    animation-delay: 0.16s;
+  }
+  .rise-3 {
+    animation-delay: 0.24s;
+  }
+  .rise-4 {
+    animation-delay: 0.32s;
+  }
+
+  /* Scroll entrance for below-the-fold content: progressively enhanced via
+     @supports, so the rest state (ordinary, fully visible layout) is what
+     every browser without this still gets — nothing here can hide content. */
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise 1ms linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}

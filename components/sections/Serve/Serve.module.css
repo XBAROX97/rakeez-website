@@ -1,0 +1,49 @@
+.serve {
+  position: relative;
+  overflow: hidden;
+}
+.serve::before {
+  content: "";
+  position: absolute;
+  inset-inline-end: -200px;
+  top: -200px;
+  inline-size: 520px;
+  block-size: 520px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(245, 207, 88, 0.14), transparent 65%);
+}
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.grid li {
+  padding: 28px;
+  border-radius: var(--r);
+  background: var(--navy-2);
+  border: 1px solid var(--lined);
+}
+.grid h3 {
+  font-size: 20px;
+  margin-block-end: 8px;
+}
+.grid p {
+  color: var(--softd);
+  font-size: 15.5px;
+}
+.icon {
+  display: grid;
+  place-items: center;
+  inline-size: 48px;
+  block-size: 48px;
+  border-radius: 14px;
+  background: rgba(245, 207, 88, 0.12);
+  color: var(--gold);
+  margin-block-end: 18px;
+}
+@media (width < 980px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

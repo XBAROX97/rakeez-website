@@ -1,0 +1,62 @@
+.statement {
+  position: relative;
+  block-size: 220vh;
+}
+
+.pin {
+  position: sticky;
+  top: 0;
+  block-size: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding-inline: var(--pad);
+}
+
+.dots {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Same two-state language as ScrollWords's own .word/.lit. */
+.dot {
+  position: absolute;
+  border-radius: 999px;
+  background: var(--gold);
+  opacity: 0.25;
+  animation: dotFloat 8s ease-in-out infinite;
+  transition: opacity 0.3s var(--ease);
+}
+.dotLit {
+  opacity: 1;
+}
+@keyframes dotFloat {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -16px;
+  }
+}
+
+@media (max-width: 899px) {
+  .dots {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce), (max-width: 899px) {
+  .statement {
+    block-size: auto;
+  }
+  .pin {
+    position: static;
+    block-size: auto;
+    padding-block: var(--section);
+  }
+}

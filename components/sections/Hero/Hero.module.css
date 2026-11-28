@@ -1,0 +1,261 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: 168px 96px;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(900px 500px at 85% -10%, rgba(245, 207, 88, 0.2), transparent 60%),
+    radial-gradient(700px 500px at -10% 110%, rgba(60, 110, 200, 0.25), transparent 60%);
+}
+:global([dir="rtl"]) .hero::before {
+  transform: scaleX(-1);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 60% 30%, #000 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at 60% 30%, #000 20%, transparent 75%);
+  pointer-events: none;
+}
+
+.mark {
+  z-index: 0;
+  opacity: 0.4;
+}
+@media (max-width: 899px) {
+  .mark {
+    opacity: 0.3;
+  }
+}
+
+.grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 6px;
+  padding-inline: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 14px;
+  color: var(--on-navy);
+}
+.pill b {
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 999px;
+  padding: 1px 12px;
+  font-size: 13px;
+}
+
+.h1 {
+  font-size: var(--text-7);
+  margin-block: 22px 20px;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+}
+:global([dir="rtl"]) .h1 {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+.h1 em {
+  font-style: normal;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lineMask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+.lineInner {
+  display: inline-block;
+  animation: lineUp 0.7s var(--ease) both;
+  animation-delay: 0.08s;
+}
+.lineMask + .lineMask .lineInner {
+  animation-delay: 0.2s;
+}
+.lineGold {
+  color: var(--gold);
+}
+@keyframes lineUp {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+.sub {
+  font-size: 19px;
+  color: var(--softd);
+  max-inline-size: 560px;
+}
+
+.ctas {
+  display: flex;
+  gap: 12px;
+  margin-block-start: 34px;
+  flex-wrap: wrap;
+}
+
+.trust {
+  display: flex;
+  gap: 32px;
+  margin-block-start: 44px;
+  flex-wrap: wrap;
+}
+.trust dt {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.trust dd {
+  font-size: 14px;
+  color: var(--softd);
+}
+
+.visual {
+  position: relative;
+  block-size: 470px;
+}
+
+.glass {
+  position: absolute;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.6);
+}
+
+.screen {
+  inset-inline-end: 0;
+  top: 10px;
+  inline-size: 92%;
+  padding: 10px;
+  animation: float 7s ease-in-out infinite;
+}
+.screen img {
+  border-radius: 12px;
+  inline-size: 100%;
+  block-size: 290px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+  padding: 4px 6px 10px;
+}
+.dots i {
+  inline-size: 9px;
+  block-size: 9px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.phone {
+  inset-inline-start: 0;
+  bottom: 0;
+  inline-size: 190px;
+  padding: 8px;
+  border-radius: 28px;
+  animation: float 7s ease-in-out -3s infinite;
+}
+.phone img {
+  border-radius: 22px;
+  block-size: 300px;
+  inline-size: 100%;
+  object-fit: cover;
+  object-position: left top;
+}
+
+.chip {
+  inset-inline-end: 6%;
+  bottom: 40px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  animation: float 7s ease-in-out -1.5s infinite;
+}
+.chip small {
+  display: block;
+  color: var(--softd);
+  font-size: 12px;
+  line-height: 1.3;
+}
+.chip strong {
+  font-size: 15px;
+  white-space: nowrap;
+}
+.chipIcon {
+  display: grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  border-radius: 12px;
+  background: var(--gold);
+  color: var(--navy);
+  flex: none;
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (width < 980px) {
+  .hero {
+    padding-block: 140px 72px;
+  }
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .visual {
+    block-size: 430px;
+  }
+}
+
+@media (width < 620px) {
+  .visual {
+    block-size: auto;
+  }
+  .screen {
+    position: relative;
+    top: 0;
+    inline-size: 100%;
+  }
+  .screen img {
+    block-size: 220px;
+  }
+  .phone,
+  .chip {
+    display: none;
+  }
+}

@@ -1,0 +1,30 @@
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: var(--navy);
+  animation: introHide 2.6s var(--ease) forwards;
+}
+@keyframes introHide {
+  0%,
+  77% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash {
+    display: none;
+  }
+}

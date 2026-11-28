@@ -1,0 +1,57 @@
+.marquee {
+  overflow: hidden;
+  background: var(--light);
+  padding-block: clamp(14px, 2.4vw, 26px);
+}
+
+.track {
+  display: flex;
+  inline-size: max-content;
+  gap: 1.2em;
+  animation: marquee var(--marquee-duration, 22s) linear infinite;
+  animation-play-state: var(--marquee-state, running);
+}
+:global([dir="rtl"]) .track {
+  animation-name: marquee-rtl;
+}
+
+.marquee:hover .track {
+  animation-play-state: paused;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 1.4em;
+  font-size: clamp(1.5rem, 3.2vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--gold);
+}
+
+.row span:nth-child(odd) {
+  color: var(--gold);
+  -webkit-text-stroke: 0;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes marquee-rtl {
+  to {
+    transform: translateX(50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+  }
+  .track .row:nth-child(2) {
+    display: none;
+  }
+}

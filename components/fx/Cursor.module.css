@@ -1,0 +1,26 @@
+.cursor {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  z-index: 999;
+  inline-size: 34px;
+  block-size: 34px;
+  margin-inline-start: -17px;
+  margin-block-start: -17px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold);
+  pointer-events: none;
+  transition:
+    inline-size 0.2s var(--ease),
+    block-size 0.2s var(--ease),
+    margin 0.2s var(--ease),
+    background-color 0.2s var(--ease);
+}
+
+.big {
+  inline-size: 56px;
+  block-size: 56px;
+  margin-inline-start: -28px;
+  margin-block-start: -28px;
+  background: rgba(245, 207, 88, 0.1);
+}

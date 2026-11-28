@@ -1,0 +1,89 @@
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.wide {
+  grid-column: 1 / -1;
+}
+.label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.control {
+  inline-size: 100%;
+  min-block-size: 48px;
+  padding: 10px 14px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line);
+  background: var(--light);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+.control:hover {
+  border-color: var(--line-hover);
+}
+.control:focus {
+  outline: none;
+  border-color: var(--navy);
+  background: var(--card);
+  box-shadow: 0 0 0 3px rgba(245, 207, 88, 0.55);
+}
+.ltrControl {
+  text-align: start;
+}
+:global([dir="rtl"]) .ltrControl {
+  text-align: end;
+}
+.message {
+  resize: vertical;
+  min-block-size: 130px;
+}
+.field[data-invalid] .control {
+  border-color: var(--danger);
+}
+.error {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--danger);
+}
+.foot {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.status {
+  font-size: 14px;
+  color: var(--soft);
+  min-block-size: 1em;
+}
+.statusDone {
+  color: var(--success);
+  font-weight: 700;
+}
+.statusFail {
+  color: var(--danger);
+  font-weight: 700;
+}
+.submit {
+  margin-inline-start: auto;
+}
+@media (width < 620px) {
+  .form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .submit {
+    inline-size: 100%;
+  }
+}
