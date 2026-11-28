@@ -503,8 +503,10 @@ if (built.length) {
     /* Built, but never listed: `/` is the locale shim and carries noindex, and
        the two error pages must not be advertised at all — a sitemap entry is a
        request to index, and asking Google to index a 404 is how a soft-404
-       warning starts. */
-    const NEVER_LISTED = new Set(["/", "/404/", "/_not-found/"]);
+       warning starts. `/baraa/` is a standalone legacy page served from
+       `public/baraa/`, not part of the bilingual route tree — it carries its
+       own noindex and is intentionally outside the sitemap. */
+    const NEVER_LISTED = new Set(["/", "/404/", "/_not-found/", "/baraa/"]);
 
     for (const url of urls) {
       if (NEVER_LISTED.has(url)) continue;
